@@ -1,0 +1,2 @@
+[Blog del cual basamos y modificamos para el proyecto actual](https://www.aprendemachinelearning.com/programa-un-coche-arduino-con-inteligencia-artificial/)
+[Aquí podemos ver el código Python Completo modificado de la Jupyter Notebook](https://github.com/jbagnato/machine-learning/blob/master/Red_Neuronal_coche.ipynb)
